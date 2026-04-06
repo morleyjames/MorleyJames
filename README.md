@@ -1,7 +1,8 @@
 # Hi, I'm James 👋
 
-Aspiring software developer with hands-on experience working with ecommerce systems, product data, and workflow automation.  
-Currently working as an Ecommerce Catalogue & Promotions Coordinator while building software tools and learning modern development practices.
+Aspiring software developer currently working with ecommerce systems, product data, and workflow automation.
+
+I currently work as an Ecommerce Catalogue & Promotions Coordinator where I support Shopify systems, manage large product catalogues, and build small tools to improve workflows.
 
 ## 💻 Tech
 - JavaScript
@@ -12,11 +13,16 @@ Currently working as an Ecommerce Catalogue & Promotions Coordinator while build
 - Workflow automation
 
 ## 🚀 Projects
+
 ### Quick Percentage Calculator
 Browser extension for quickly calculating percentage discounts and percentage differences.
 
+🔗 https://github.com/morleyjames/quick-percentage-calculator
+
 ### Shopify Multi-SKU Search
-Tool that converts lists of SKUs into Shopify Admin search queries, designed to save time when working with large ecommerce catalogues.
+Tool that converts lists of SKUs into Shopify Admin search queries, helping ecommerce teams work with large catalogues more efficiently.
+
+🔗 https://github.com/morleyjames/shopify-multi-sku-search
 
 ## 📚 Currently Learning
 - JavaScript fundamentals
@@ -24,6 +30,4 @@ Tool that converts lists of SKUs into Shopify Admin search queries, designed to 
 - Software engineering principles
 
 ## 📍 About Me
-Based in the UK and currently transitioning into software engineering through personal projects, self-learning, and hands-on problem solving.
-
----
+Based in the UK and currently transitioning into software engineering through personal projects and self-directed learning.
